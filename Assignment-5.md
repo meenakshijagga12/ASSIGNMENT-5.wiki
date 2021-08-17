@@ -38,6 +38,7 @@
 
 
 
+
    3. Click **Start with a free website** on next screen.
    4. You'll be redirected to your new site's dashboard. 
    5. Complete the checkpoints listed under **Site setup**.
