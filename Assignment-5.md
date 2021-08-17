@@ -25,7 +25,9 @@
    5. Create your password. 
    6. Click on **Done**.
 
-   **Note:** Use an available username and verify your email before proceeding   
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_181329.jpg)
+  
+ **Note:** Use an available username and verify your email before proceeding   
               further.
 
 ## Get a Domain 
