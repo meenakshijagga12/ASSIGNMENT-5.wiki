@@ -43,6 +43,13 @@
 
 
    3. Click **Start with a free website** on next screen.
+  
+
+
+
+
+  ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193800.jpg) 
+  
    4. You'll be redirected to your new site's dashboard. 
    5. Complete the checkpoints listed under **Site setup**.
 
