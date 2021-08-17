@@ -28,7 +28,7 @@
    **Note:** Use an available username and verify your email before proceeding   
               further.
 
-## Get a domain 
+## Get a Domain 
 
    1. On next screen, enter any website name or any domain name you precedence.
    2. Choose the free name from given suggestions.
@@ -49,9 +49,19 @@
    4. Click on **Return to my page**.
 
 
-## Create a page
+## Create a Page
 
    1. Click on **Pages > Add new** on the sidebar of dashboard.
+   2. Select any layout of your wish.
+   3. You can also choose **Blankpage** and edit it.
+
+   4. Click on **Publish** to publish any layout of your choice.
+
+
+## Create a Menu
+
+
+1. Click on **Appearance > Menus**.
 
 
 
