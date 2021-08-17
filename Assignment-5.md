@@ -75,6 +75,7 @@
 
 
 1. Click on **Appearance > Menus**.
+2. Click **New menu** on the next screen 
 
 
 
