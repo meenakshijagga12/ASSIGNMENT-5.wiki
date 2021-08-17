@@ -1,4 +1,4 @@
-
+![](ehttps://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_181329.jpg)
     
 #  How to publish a free blog on WordPress 
 
@@ -19,13 +19,12 @@
    1. Visit
    2. Click **Start your website**
 
-![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/Screenshot_20210817-141628_Chrome.jpg)#  How to publish a free blog on WordPress
+
    
    3. Enter your email address
    4. Choose your username
    5. Create your password 
    6. Click on **Done**
-
 
 
 
