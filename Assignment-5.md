@@ -19,7 +19,9 @@
    1. Visit
    2. Click on **Start your website**.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_175208.jpg)
  
+  
    3. Enter your email address.
    4. Choose your username.
    5. Create your password. 
