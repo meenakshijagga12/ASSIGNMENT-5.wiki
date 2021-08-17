@@ -17,10 +17,11 @@
 ## Create an account on WordPress
  
    1. Visit
-   2. Click **Start your website**
-
-
+   2. Click on **Startyourwebsite**
    
+
+
+ 
    3. Enter your email address
    4. Choose your username
    5. Create your password 
