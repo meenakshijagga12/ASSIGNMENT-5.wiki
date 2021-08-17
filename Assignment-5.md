@@ -32,10 +32,10 @@
 
 ## Get a Domain 
 
-   1. On next screen, enter any website name or any domain name you precedence.
+   1. On next screen, enter any website name or any domain name of your precedence.
    2. Choose the free name from given suggestions.
 
-
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193715.jpg)
 
 
 
