@@ -17,13 +17,13 @@
 ## Create an account on WordPress
  
    1. Visit
-   2. Click on **Start your website**
+   2. Click on **Start your website**.
 
  
-   3. Enter your email address
-   4. Choose your username
-   5. Create your password 
-   6. Click on **Done**
+   3. Enter your email address.
+   4. Choose your username.
+   5. Create your password. 
+   6. Click on **Done**.
 
    **Note:** Use an available username and verify your email before proceeding   
               further.
@@ -36,14 +36,22 @@
 
 
 
-   3. Click **Start with a free website** on next screen
-   4. You'll be redirected to your new site's dashboard 
-   5. Complete the checkpoints listed under **Site setup**
+   3. Click **Start with a free website** on next screen.
+   4. You'll be redirected to your new site's dashboard. 
+   5. Complete the checkpoints listed under **Site setup**.
 
 
 ## Name the Site
 
-   1. Click on **Name **
+   1. Click on **Name your Site** on your site page.
+   2. Enter your title name.
+   3. Click in **Save settings**.
+   4. Click on **Return to my page**.
+
+
+## Create a page
+
+   1. Click on **Pages > Add new** on the sidebar of dashboard.
 
 
 
