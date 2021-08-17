@@ -10,7 +10,17 @@
     publish your blogs and writing content online. This documentation will
     help you to publish a free blog on WordPress.
 
-    For more information, visit: WordPress website  
+    For more information, visit:(WordPress)(https://wordpress.com)
+
+## Create an account on WordPress
+ 
+   1. Visit
+   2. Click on **Start your website**
+
+
+   
+
+
 
 
 
