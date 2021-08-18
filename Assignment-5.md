@@ -18,7 +18,7 @@
 
 ## Create an account on WordPress
  
-   1. Visit
+   1. For more information, visit: [WordPress website](#WordPress-website)
    2. Click on **Start your website**.
 
 ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_175208.jpg)
