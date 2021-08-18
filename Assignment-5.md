@@ -173,7 +173,9 @@
   3. The pages have different blocks, you can edit any of your choice.
   4. Click on **plus** sign to get more option and to visit the sidebar.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_195108.jpg)
 
+ 
 
   5. Click the **Update** to save the changes.
 
