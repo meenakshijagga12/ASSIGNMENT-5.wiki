@@ -38,7 +38,7 @@
    1. On next screen, enter any website name or any domain name of your precedence.
    2. Choose the free name from given suggestions.
 
-![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193715.jpg)
+![![](https://github.com/meenakshijagga12/ASSIGNMENT-5/wiki/Assignment-5/_edit)](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193715.jpg)
 
 
 
