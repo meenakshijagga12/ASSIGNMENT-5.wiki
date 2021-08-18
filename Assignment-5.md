@@ -143,7 +143,7 @@
 2. Click **New menu** on the next screen. 
 
 
-
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_191734.jpg)
 
 3. Select menu location and give name to your menu.
 4. Click on **next**.
