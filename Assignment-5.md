@@ -237,7 +237,7 @@
  
    1. On the dashboard, click on **Post > Add New**.
   
-   2. Add title on your next screen and start typing to get more options.
+   2. Add the title on your next screen and start typing to get more options.
  
 
 
@@ -258,7 +258,7 @@
  ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_202006.jpg)
 
 
-**Note:** You can delte or edit pages later if you want.
+**Note:** You can delete or edit pages later if you want.
 
 
 **Tip:** You can visit **Quick link** through **home page**.
