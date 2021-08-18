@@ -163,8 +163,18 @@
   1. Go to your dashboard and click on (three dots) icon on right side of your 
      screen.
   2. Click on **Edit**.
+ 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_195032.jpg)
+
+
+
+
+
   3. The pages have different blocks, you can edit any of your choice.
   4. Click on **plus** sign to get more option and to visit the sidebar.
+
+
+
   5. Click the **Update** to save the changes.
 
 
