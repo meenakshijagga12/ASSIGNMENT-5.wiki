@@ -87,6 +87,14 @@
 ## Name the Site
 
    1. Click on **Name your Site** on your site page.
+   
+
+
+
+
+   ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193732.jpg)
+
+
    2. Enter your title name.
    3. Click in **Save settings**.
    4. Click on **Return to my page**.
