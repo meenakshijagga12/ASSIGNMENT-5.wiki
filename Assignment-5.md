@@ -42,7 +42,7 @@
 
 ## Create an account on WordPress
  
-   1. For more information, visit: [WordPress website](#WordPress-website)
+   1. For more information, visit: [WordPress website ](https://www.google.com/search?q=WordPress+website&oq=WordPress+website&aqs=chrome..69i57j69i65.8315j0j7&client=tablet-android-samsung-nf-rev1&sourceid=chrome-mobile&ie=UTF-8)
    2. Click on **Start your website**.
 
 ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_175208.jpg)
