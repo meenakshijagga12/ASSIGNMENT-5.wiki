@@ -1,7 +1,32 @@
 [Publish a free blog on WordPress 
 ](#Publish-a-free-blog-on-WordPress 
 )
-    
+ 
+[Outline](#Outline)  
+
+[Create an account on WordPress
+ ](#Create-an-account-on-WordPress
+ ) 
+
+[Get a Domain 
+](#Get-a-Domain 
+)
+
+[Name the Site
+](#Name-the-Site
+)
+
+[Create a page](#Create-a-page)
+
+[Create a Menu
+](#Create-a-Menu
+)
+
+[Edit the page](#Edit-the-page)
+
+[Upload a post
+](#Upload-a-post)
+
 #  Publish a free blog on WordPress 
 
    WordPress is the technical platform of blogging world. This is the step by 
@@ -67,7 +92,7 @@
    4. Click on **Return to my page**.
 
 
-## Create a Page
+## Create a page
 
    1. Click on **Pages > Add new** on the sidebar of dashboard.
    2. Select any layout of your wish.
