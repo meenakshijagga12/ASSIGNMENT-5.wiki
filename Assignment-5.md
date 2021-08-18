@@ -1,5 +1,4 @@
-[Publish a free blog on WordPress 
-](#Publish-a-free-blog-on-WordPress)
+
 
  
 [Outline](#Outline)  
@@ -115,11 +114,15 @@
 
 
 
-  ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193909.jpg) 
+ 
 
    2. Select any layout of your wish.
-   3. You can also choose **Blankpage** and edit it.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193817.jpg)[Publish a free blog on WordPress 
+](#Publish-a-free-blog-on-WordPress)
+
+
+   3. You can also choose **Blankpage** and edit it.
    4. Click on **Publish** to publish any layout of your choice.
 
 
