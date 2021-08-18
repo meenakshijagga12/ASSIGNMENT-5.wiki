@@ -261,7 +261,7 @@
 **Note:** You can delete or edit pages later if you want.
 
 
-**Tip:** You can visit **Quick link** through **home page**.
+**Tip:** You can visit **Quick link** through the **home page**.
 
 
 
