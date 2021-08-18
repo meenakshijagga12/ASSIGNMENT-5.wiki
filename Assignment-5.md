@@ -78,8 +78,9 @@
 
 
 1. Click on **Appearance > Menus**.
-2. Click **New menu** on the next screen 
-
+2. Click **New menu** on the next screen. 
+3. Select menu location and give name to your menu.
+4. 
 
 
 
