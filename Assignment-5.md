@@ -153,7 +153,7 @@
 
 
 
-6. Then, ckick on **Save changes**.
+6. Then, click on **Save changes**.
 
 ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_191904.jpg)
 
