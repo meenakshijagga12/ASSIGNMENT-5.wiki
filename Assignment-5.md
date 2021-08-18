@@ -201,7 +201,7 @@
 ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_201947.jpg)
 
   5. Click on **Publish** again to upload your content or post.
-
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_202006.jpg)
 
 **Note:** You can delte or edit pages later if you want.
 
