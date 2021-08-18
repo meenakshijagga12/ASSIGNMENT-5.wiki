@@ -80,7 +80,10 @@
 1. Click on **Appearance > Menus**.
 2. Click **New menu** on the next screen. 
 3. Select menu location and give name to your menu.
-4. 
+4. Click on **next**.
+5. Add all the created pages, by clicking on **Add items**.
+6. Then, ckick on **Save changes**.
+
 
 
 
