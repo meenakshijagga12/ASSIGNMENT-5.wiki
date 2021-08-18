@@ -110,6 +110,13 @@
 ## Create a page
 
    1. Click on **Pages > Add new** on the sidebar of dashboard.
+  
+
+
+
+
+  ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210817_193909.jpg) 
+
    2. Select any layout of your wish.
    3. You can also choose **Blankpage** and edit it.
 
