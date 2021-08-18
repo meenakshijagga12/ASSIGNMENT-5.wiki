@@ -129,6 +129,7 @@
 
   4. Click on **Publish** to publish any layout of your choice.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_190141.jpg)
 
 ## Create a Menu
 
