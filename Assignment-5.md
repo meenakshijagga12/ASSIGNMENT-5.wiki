@@ -198,7 +198,7 @@
 
 
   
-   1. Go to your dashboard and click on (three dots) icon on right side of your 
+   1. Go to your dashboard and click on the (three dots) icon on the right side of your 
      screen.
  
    2. Click on **Edit**.
