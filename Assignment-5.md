@@ -69,7 +69,7 @@
 ## Get a Domain 
 
   
-   1. On next screen, enter any website name or any domain name of your precedence.
+   1. On thenext screen, enter any website name or any domain name of your precedence.
   
    2. Choose the free name from given suggestions.
 
@@ -79,7 +79,7 @@
 
 
   
-   3. Click **Start with a free website** on next screen.
+   3. Click **Start with a free website** on the next screen.
   
 
 
@@ -130,7 +130,7 @@
 ## Create a page
 
   
-   1. Click on **Pages > Add new** on the sidebar of dashboard.
+   1. Click on **Pages > Add new** on the sidebar of the dashboard.
   
 
 
