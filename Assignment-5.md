@@ -96,6 +96,18 @@
   5. Click the **Update** to save the changes.
 
 
+## Upload a post
+
+  1. On the dashboard, ckick on **Post > Add New**.
+  2. Add title on your next screen and start typing to get more options.
+  3. Find more options on the sidebar by clicking **Plus sing**.
+  4. Click **Pulish** and check your content before uploading or publishing it.
+  5. Click on **Publish** again to upload your content or post.
+
+
+**Note:** You can delte or edit pages later if you want.
+
+
 
 
 
