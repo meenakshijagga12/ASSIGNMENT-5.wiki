@@ -147,7 +147,7 @@
 
 
   
-   3. You can also choose **Blankpage** and edit it.
+   3. You can also choose **Blank page** and edit it.
    
 ![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_185959.jpg)
 
