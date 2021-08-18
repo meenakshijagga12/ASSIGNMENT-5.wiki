@@ -155,6 +155,7 @@
 
 6. Then, ckick on **Save changes**.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_191904.jpg)
 
 ## Edit the page
 
