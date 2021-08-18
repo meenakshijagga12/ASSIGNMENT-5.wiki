@@ -184,6 +184,7 @@
 
   5. Click the **Update** to save the changes.
 
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_195218.jpg)
 
 ## Upload a post
 
