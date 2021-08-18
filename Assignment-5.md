@@ -28,8 +28,8 @@
 
 #  Publish a free blog on WordPress 
 
-   WordPress is the technical platform of blogging world. This is the step by 
-   step representation of how publish your free blog on WordPress.
+   WordPress is the technical platform of the blogging world. This is the step by 
+   step representation of how to publish your free blog on WordPress.
 
 
 ##  Outline 
