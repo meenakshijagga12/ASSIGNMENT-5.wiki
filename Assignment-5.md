@@ -190,8 +190,16 @@
 
   1. On the dashboard, ckick on **Post > Add New**.
   2. Add title on your next screen and start typing to get more options.
+ 
+
+![](https://github.com/meenakshijagga12/ASSIGNMENT-5/blob/main/20210818_201930.jpg)
+
+
   3. Find more options on the sidebar by clicking **Plus sing**.
   4. Click **Pulish** and check your content before uploading or publishing it.
+ 
+
+
   5. Click on **Publish** again to upload your content or post.
 
 
